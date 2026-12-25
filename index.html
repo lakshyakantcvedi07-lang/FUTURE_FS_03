@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brew &amp; Crumb — Local Café &amp; Bakery</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-stone-950 text-stone-100 antialiased">
+  <header class="sticky top-0 z-20 border-b border-stone-800 bg-stone-950/90 backdrop-blur">
+    <div class="mx-auto flex max-w-5xl items-center justify-between px-5 py-4">
+      <a href="#" class="text-lg font-bold tracking-tight text-amber-300">Brew &amp; Crumb</a>
+      <nav class="flex gap-5 text-sm text-stone-300">
+        <a href="#menu" class="hover:text-white">Menu</a>
+        <a href="#pitch" class="hover:text-white">Why Us</a>
+        <a href="#visit" class="hover:text-white">Visit</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-5xl px-5 py-14 space-y-20">
+    <section class="grid gap-8 md:grid-cols-2 items-center">
+      <div class="space-y-4">
+        <p class="text-xs uppercase tracking-widest text-amber-400">Local Café Concept • Muradnagar &amp; NCR</p>
+        <h1 class="text-4xl font-bold tracking-tight text-white sm:text-5xl">
+          Fresh coffee &amp; warm bakes, one tap away.
+        </h1>
+        <p class="text-stone-300 leading-relaxed">
+          Mobile-first ordering menu, daily combo deals, and instant WhatsApp table or takeaway booking for neighborhood regulars and students.
+        </p>
+        <div class="flex flex-wrap gap-3 pt-2">
+          <a href="#menu" class="rounded-lg bg-amber-400 px-5 py-2.5 text-sm font-semibold text-stone-950">
+            Explore Menu
+          </a>
+          <a href="#visit" class="rounded-lg border border-stone-700 px-5 py-2.5 text-sm font-medium text-stone-200">
+            Book Table / Order
+          </a>
+        </div>
+      </div>
+      <div class="rounded-2xl border border-stone-800 bg-stone-900 p-6 space-y-4">
+        <div class="flex items-center justify-between border-b border-stone-800 pb-3">
+          <span class="text-sm font-semibold text-white">Today's Campus Combo</span>
+          <span class="rounded bg-amber-400/20 px-2.5 py-0.5 text-xs text-amber-300">₹149</span>
+        </div>
+        <p class="text-sm text-stone-300">Cold Brew + Garlic Cheese Toast + Brownie Bite (12 PM – 6 PM).</p>
+        <div class="grid grid-cols-3 gap-2 pt-2 text-center text-xs">
+          <div class="rounded-lg bg-stone-950 p-3 border border-stone-800">
+            <p class="font-bold text-amber-300">4.9★</p>
+            <p class="text-stone-400">Local Rating</p>
+          </div>
+          <div class="rounded-lg bg-stone-950 p-3 border border-stone-800">
+            <p class="font-bold text-amber-300">15 min</p>
+            <p class="text-stone-400">Prep Time</p>
+          </div>
+          <div class="rounded-lg bg-stone-950 p-3 border border-stone-800">
+            <p class="font-bold text-amber-300">Direct</p>
+            <p class="text-stone-400">0% Commission</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="space-y-5">
+      <h2 class="text-2xl font-bold text-white">Popular Menu</h2>
+      <div class="grid gap-4 sm:grid-cols-3">
+        <div class="rounded-xl border border-stone-800 bg-stone-900/70 p-5 space-y-1">
+          <div class="flex justify-between font-semibold text-white"><span>Classic Cold Coffee</span><span class="text-amber-300">₹99</span></div>
+          <p class="text-sm text-stone-400">Thick blended espresso with chilled milk.</p>
+        </div>
+        <div class="rounded-xl border border-stone-800 bg-stone-900/70 p-5 space-y-1">
+          <div class="flex justify-between font-semibold text-white"><span>Peri-Peri Paneer Wrap</span><span class="text-amber-300">₹129</span></div>
+          <p class="text-sm text-stone-400">Grilled cottage cheese, crunchy slaw, herb dip.</p>
+        </div>
+        <div class="rounded-xl border border-stone-800 bg-stone-900/70 p-5 space-y-1">
+          <div class="flex justify-between font-semibold text-white"><span>Walnut Fudge Brownie</span><span class="text-amber-300">₹89</span></div>
+          <p class="text-sm text-stone-400">Baked fresh every morning with dark cocoa.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="pitch" class="rounded-2xl border border-stone-800 bg-stone-900/50 p-6 space-y-3">
+      <h2 class="text-xl font-bold text-white">How This Website Helps Growth</h2>
+      <ul class="list-disc pl-5 space-y-1.5 text-sm text-stone-300">
+        <li>Reduces aggregator commission by routing repeat orders directly to the café.</li>
+        <li>Shows clear menu pricing and combos on mobile before customers travel.</li>
+        <li>Captures group/birthday bookings and takeaway requests quickly.</li>
+      </ul>
+    </section>
+
+    <section id="visit" class="rounded-2xl border border-stone-800 bg-stone-900/70 p-6 space-y-4">
+      <h2 class="text-xl font-bold text-white">Quick Order / Table Inquiry</h2>
+      <form onsubmit="event.preventDefault(); document.getElementById('msg').classList.remove('hidden');" class="grid gap-3 sm:grid-cols-3">
+        <input required placeholder="Your Name" class="rounded-lg border border-stone-700 bg-stone-950 px-3 py-2 text-sm" />
+        <input required placeholder="Phone / WhatsApp" class="rounded-lg border border-stone-700 bg-stone-950 px-3 py-2 text-sm" />
+        <button class="rounded-lg bg-amber-400 px-4 py-2 text-sm font-semibold text-stone-950">Request Callback</button>
+      </form>
+      <p id="msg" class="hidden text-sm text-emerald-400">Inquiry noted (demo preview for pitch).</p>
+    </section>
+  </main>
+
+  <footer class="border-t border-stone-800 py-6 text-center text-xs text-stone-500">
+    Demo Pitch Project by Lakshya Kant Chaturvedi • Future Interns Task 3
+  </footer>
+</body>
+</html>
